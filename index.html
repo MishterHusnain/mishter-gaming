@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mishter Gaming — Reviews, News &amp; Opinion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="halftone" aria-hidden="true"></div>
+
+<!-- MASTHEAD -->
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a href="#top" class="logo">
+      <span class="logo__mishter">MISHTER</span>
+      <span class="logo__gaming">GAMING</span>
+    </a>
+    <nav class="masthead__nav">
+      <a href="#reviews">Reviews</a>
+      <a href="#news">News</a>
+      <a href="#opinion">Opinion</a>
+    </nav>
+    <div class="masthead__issue">Issue №14 — Summer 2026</div>
+  </div>
+  <div class="masthead__rule"></div>
+</header>
+
+<main id="top">
+
+  <!-- HERO / FEATURE STORY -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__cover" data-genre="rpg">
+        <span class="hero__genre-tag">FANTASY RPG</span>
+        <div class="score-stamp score-stamp--lg" data-reveal-stamp>
+          <span class="score-stamp__num">9.2</span>
+          <span class="score-stamp__label">EDITOR'S<br>PICK</span>
+        </div>
+      </div>
+      <div class="hero__copy">
+        <span class="kicker kicker--orange">Review · Ashfall Kingdoms</span>
+        <h1 class="hero__title">A hundred hours in, and it still surprises me.</h1>
+        <p class="hero__dek">
+          Ashfall Kingdoms trades open-world bloat for a map you can actually
+          hold in your head — and every one of its forty-odd hours earns its
+          place. This is the fantasy RPG the genre needed after a decade of
+          checklists.
+        </p>
+        <div class="byline">
+          <span class="byline__name">Written by Aiman Raza</span>
+          <span class="byline__dot">·</span>
+          <span class="byline__date">14 min read</span>
+        </div>
+        <a href="#reviews" class="btn-read">Read the full review →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Latest Reviews</h2>
+        <div class="section__filters" id="reviewFilters">
+          <button class="filter-tab is-active" data-genre="all">All</button>
+          <button class="filter-tab" data-genre="rpg">RPG</button>
+          <button class="filter-tab" data-genre="shooter">Shooter</button>
+          <button class="filter-tab" data-genre="indie">Indie</button>
+          <button class="filter-tab" data-genre="sim">Sim</button>
+        </div>
+      </div>
+
+      <div class="review-grid" id="reviewGrid">
+        <!-- injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section section--news" id="news">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">News Desk</h2>
+      </div>
+      <div class="news-list" id="newsList">
+        <!-- injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINION -->
+  <section class="section" id="opinion">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Opinion</h2>
+      </div>
+      <div class="opinion-grid" id="opinionGrid">
+        <!-- injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER STRIP -->
+  <section class="newsletter">
+    <div class="wrap newsletter__inner">
+      <div>
+        <h3>The Sunday Save Point</h3>
+        <p>One email a week. The reviews and news that actually mattered, none of the noise.</p>
+      </div>
+      <form class="newsletter__form" id="newsletterForm">
+        <input type="email" placeholder="you@example.com" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span class="logo logo--small">
+      <span class="logo__mishter">MISHTER</span>
+      <span class="logo__gaming">GAMING</span>
+    </span>
+    <span class="footer__note">Independent games coverage. No sponsored scores, ever.</span>
+  </div>
+</footer>
+
+<!-- ARTICLE MODAL (placeholder read-more view) -->
+<div class="modal" id="articleModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true">
+    <button class="modal__close" data-close aria-label="Close">✕</button>
+    <span class="kicker" id="modalKicker">Review</span>
+    <h3 id="modalTitle">Article title</h3>
+    <p class="byline" id="modalByline"></p>
+    <p id="modalBody" class="modal__body"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
